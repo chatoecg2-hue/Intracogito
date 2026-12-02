@@ -432,8 +432,8 @@ def with_newsletter(body_html, prefix="../"):
 # ---------------------------------------------------------------------------
 BOOK_TITLE = "Le dialogue des siècles"
 BOOK_TAGLINE = "Une philosophie pour mieux penser et agir"
-BOOK_URL = "livre.html"
-BOOK_RELEASE_TEXT = "Le livre sera disponible d’ici deux semaines."
+BOOK_URL = "https://www.amazon.fr/dp/B0HSSMPT1X"  # sorti : page Amazon (décembre 2026)
+BOOK_RELEASE_TEXT = "Le livre est disponible sur Amazon."
 
 def _book_href(prefix=""):
     if BOOK_URL.startswith("http"):
@@ -2920,17 +2920,16 @@ page_404_html = f"""<!doctype html>
 """
 
 # ---------------------------------------------------------------------------
-# PAGE: livre.html, page d'attente du livre (noindex, hors sitemap tant
-# qu'il n'est pas sorti ; à transformer en vraie page livre à la sortie)
+# PAGE: livre.html, page du livre (indexée, dans le sitemap depuis la sortie
+# du livre en décembre 2026 ; le bouton principal mène à Amazon)
 # ---------------------------------------------------------------------------
 livre_html = f"""<!doctype html>
 <html lang="fr">
 <head>
 {head_meta(
     f"{BOOK_TITLE} | Intracogito",
-    f"{BOOK_TITLE}, le livre d'Elouan Noël : {BOOK_TAGLINE.lower()}. Bientôt disponible.",
+    f"{BOOK_TITLE}, le livre d'Elouan Noël : {BOOK_TAGLINE.lower()}. Disponible sur Amazon.",
     "livre.html",
-    robots="noindex, follow",
     image=f"{BASE_URL}/assets/img/livre-dialogue-des-siecles-banniere-v3.webp",
 )}
 </head>
@@ -2942,15 +2941,15 @@ livre_html = f"""<!doctype html>
 <div class="wrap book-page">
   <img class="book-page-cover" src="assets/img/livre-dialogue-des-siecles-couverture.webp" alt="Couverture du livre {BOOK_TITLE}, d'Elouan Noël" width="338" height="490" />
   <div class="book-page-text">
-    <span class="hero-eyebrow book-page-eyebrow">Bientôt disponible</span>
+    <span class="hero-eyebrow book-page-eyebrow">Disponible</span>
     <h1>{BOOK_TITLE}</h1>
     <p class="book-page-tagline">{BOOK_TAGLINE}</p>
     <p class="book-page-author">Elouan Noël</p>
     <p class="book-page-release">{BOOK_RELEASE_TEXT}</p>
-    <p>Pour être prévenu de sa sortie, le plus simple est de rejoindre la newsletter Intracogito : une édition chaque dimanche, 4 ou 5 citations commentées autour d’un thème.</p>
+    <p>Pour continuer chaque semaine, la newsletter Intracogito propose une édition chaque dimanche : 4 ou 5 citations commentées autour d’un thème.</p>
     <div class="book-page-actions">
-      <a href="{NEWSLETTER_URL}" target="_blank" rel="noopener" class="hero-cta" data-umami-event="clic-newsletter-page-livre">Être prévenu de la sortie →</a>
-      <a href="intracogito.html" class="book-page-link">Lire les éditions Intracogito</a>
+      <a {_book_href()} class="hero-cta" data-umami-event="clic-amazon-page-livre">Acheter sur Amazon →</a>
+      <a href="{NEWSLETTER_URL}" target="_blank" rel="noopener" class="book-page-link" data-umami-event="clic-newsletter-page-livre">Rejoindre la newsletter</a>
     </div>
   </div>
 </div>
@@ -3101,6 +3100,7 @@ files = {
     "index.html": index_html,
     "essais.html": essais_html,
     "mentions-legales.html": mentions_legales_html,
+    "livre.html": livre_html,  # page du livre, dans le sitemap depuis la sortie
     "a-propos.html": a_propos_html,
 }
 files.update({e["href"]: _COGITO_HTML_BY_HREF[e["href"]] for e in COGITO_ESSAYS})  # essais en stock exclus
@@ -3129,7 +3129,6 @@ files["sitemap.xml"] = f"""<?xml version="1.0" encoding="UTF-8"?>
 {sitemap_entries}
 </urlset>
 """
-files["livre.html"] = livre_html  # hors sitemap tant que le livre n'est pas sorti (noindex)
 files["404.html"] = page_404_html  # hors sitemap (page d'erreur, noindex)
 
 # Fichier de vérification de propriété Google Search Console pour https://intracogito.fr/
