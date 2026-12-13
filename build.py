@@ -65,6 +65,18 @@ _MYTHO_DATES = re.findall(r'"category":\s*"mythologie"[^{}]*?"date":\s*"(\d{4}-\
 MYTHOLOGIE_OUVERTE = bool(_MYTHO_DATES) and is_due(min(_MYTHO_DATES))
 
 IMG_DIMENSIONS = {
+    "assets/img/philosophe-camus-cover.webp": (1200, 630),
+    "assets/img/philosophe-nietzsche-cover.webp": (1200, 630),
+    "assets/img/philosophe-socrate-cover.webp": (1200, 630),
+    "assets/img/concept-eudaimonia-cover.webp": (1200, 630),
+    "assets/img/concept-epoche-cover.webp": (1200, 630),
+    "assets/img/concept-surhomme-cover.webp": (1200, 630),
+    "assets/img/comparatif-ataraxie-vs-apathie-cover.webp": (1200, 630),
+    "assets/img/comparatif-sartre-vs-camus-cover.webp": (1200, 630),
+    "assets/img/comparatif-stoicisme-vs-tcc-cover.webp": (1200, 630),
+    "assets/img/mythologie-boite-de-pandore-cover.webp": (1200, 630),
+    "assets/img/mythologie-epee-de-damocles-cover.webp": (1200, 630),
+    "assets/img/mythologie-supplice-de-tantale-cover.webp": (1200, 630),
     "assets/img/mythologie-icare-fig1.webp": (1100, 820),
     "assets/img/mythologie-icare-fig2.webp": (1100, 821),
     "assets/img/mythologie-icare-fig3.webp": (1100, 733),
@@ -2732,8 +2744,8 @@ philosophe_camus_html = real_article_page(
     chapo="Albert Camus part d’un constat sans illusion : le monde ne répond pas à notre besoin de sens. Plutôt que de désespérer ou de se réfugier dans une croyance, il propose de vivre ce désaccord à fond, avec lucidité, révolte et mesure.",
     ref="Philosophe",
     description="Albert Camus et sa philosophie expliqués simplement : l’absurde, Sisyphe heureux, la révolte, et ce que sa pensée change dans ta façon de vivre.",
-    cover_path=None,
-    cover_credit=None,
+    cover_path="assets/img/philosophe-camus-cover.webp",
+    cover_credit="Baie méditerranéenne, voiliers et tour au soleil",
     tags=[("philosophes.html", "Philosophes")],
     body_html=PHILOSOPHE_CAMUS_BODY,
     word_count=805,
@@ -2751,7 +2763,7 @@ _PILIER_PHILOSOPHE_CAMUS = {
     "category": "philosophes", "subtopic": "Camus", "date": "9999-12-31",
     "href": "philosophes/camus.html", "title": "Camus",
     "chapo": "Vivre pleinement dans un monde qui ne répond pas",
-    "img": "assets/img/og-default.jpg", "html": philosophe_camus_html,
+    "img": "assets/img/philosophe-camus-cover.webp", "html": philosophe_camus_html,
 }
 PILIER_PAGES.append(_PILIER_PHILOSOPHE_CAMUS)
 _register_pilier_page(_PILIER_PHILOSOPHE_CAMUS)
@@ -2764,8 +2776,8 @@ philosophe_nietzsche_html = real_article_page(
     chapo="Nietzsche est souvent réduit à quelques formules choc. Derrière elles se trouve une question très concrète : comment vivre une vie à soi, quand les valeurs reçues ne tiennent plus ? Sa réponse est exigeante, mais elle parle à quiconque veut cesser de vivre par habitude.",
     ref="Philosophe",
     description="Nietzsche expliqué simplement : la mort de Dieu, deviens ce que tu es, l’amor fati et la volonté de puissance, appliqués à ta vie de tous les jours.",
-    cover_path=None,
-    cover_credit=None,
+    cover_path="assets/img/philosophe-nietzsche-cover.webp",
+    cover_credit="Paysage boisé au pied de pics rocheux",
     tags=[("philosophes.html", "Philosophes")],
     body_html=PHILOSOPHE_NIETZSCHE_BODY,
     word_count=786,
@@ -2783,7 +2795,7 @@ _PILIER_PHILOSOPHE_NIETZSCHE = {
     "category": "philosophes", "subtopic": "Nietzsche", "date": "9999-12-31",
     "href": "philosophes/nietzsche.html", "title": "Nietzsche",
     "chapo": "Devenir qui l’on est, sans morale toute faite",
-    "img": "assets/img/og-default.jpg", "html": philosophe_nietzsche_html,
+    "img": "assets/img/philosophe-nietzsche-cover.webp", "html": philosophe_nietzsche_html,
 }
 PILIER_PAGES.append(_PILIER_PHILOSOPHE_NIETZSCHE)
 _register_pilier_page(_PILIER_PHILOSOPHE_NIETZSCHE)
@@ -2796,8 +2808,8 @@ philosophe_socrate_html = real_article_page(
     chapo="Socrate n’a rien écrit, et pourtant toute la philosophie occidentale part de lui. Sa méthode tient en peu de choses : poser des questions, reconnaître ce qu’on ignore, et vivre en accord avec ce qu’on pense, jusqu’au bout.",
     ref="Philosophe",
     description="Socrate expliqué simplement : « connais-toi toi-même », savoir qu’on ne sait rien, la maïeutique et sa mort, et ce que sa philosophie t’apprend aujourd’hui.",
-    cover_path=None,
-    cover_credit=None,
+    cover_path="assets/img/philosophe-socrate-cover.webp",
+    cover_credit="Ruines antiques au-dessus d’une plaine au couchant",
     tags=[("philosophes.html", "Philosophes")],
     body_html=PHILOSOPHE_SOCRATE_BODY,
     word_count=682,
@@ -2815,7 +2827,7 @@ _PILIER_PHILOSOPHE_SOCRATE = {
     "category": "philosophes", "subtopic": "Socrate", "date": "9999-12-31",
     "href": "philosophes/socrate.html", "title": "Socrate",
     "chapo": "Savoir qu’on ne sait pas, et ne pas fuir",
-    "img": "assets/img/og-default.jpg", "html": philosophe_socrate_html,
+    "img": "assets/img/philosophe-socrate-cover.webp", "html": philosophe_socrate_html,
 }
 PILIER_PAGES.append(_PILIER_PHILOSOPHE_SOCRATE)
 _register_pilier_page(_PILIER_PHILOSOPHE_SOCRATE)
@@ -2827,8 +2839,8 @@ concept_eudaimonia_html = real_article_page(
     chapo="Eudaimonia est le mot grec qu’on traduit souvent par bonheur. Mais chez Aristote, il désigne moins une émotion agréable qu’une vie réussie : le fait de développer pleinement ce qu’on a de meilleur, jour après jour.",
     ref="Concept",
     description="Eudaimonia : définition simple du bonheur selon Aristote, la différence avec le plaisir, et comment viser une vie épanouie au quotidien.",
-    cover_path=None,
-    cover_credit=None,
+    cover_path="assets/img/concept-eudaimonia-cover.webp",
+    cover_credit="Maison au bord d’un lac, promeneurs au repos dans les fleurs",
     tags=[("concepts.html", "Concepts")],
     body_html=CONCEPT_EUDAIMONIA_BODY,
     word_count=687,
@@ -2845,7 +2857,7 @@ _PILIER_CONCEPT_EUDAIMONIA = {
     "category": "concepts", "date": "9999-12-31",
     "href": "concepts/eudaimonia.html", "title": "Eudaimonia",
     "chapo": "Le bonheur comme épanouissement, pas comme plaisir",
-    "img": "assets/img/og-default.jpg", "html": concept_eudaimonia_html,
+    "img": "assets/img/concept-eudaimonia-cover.webp", "html": concept_eudaimonia_html,
 }
 PILIER_PAGES.append(_PILIER_CONCEPT_EUDAIMONIA)
 _register_pilier_page(_PILIER_CONCEPT_EUDAIMONIA)
@@ -2857,8 +2869,8 @@ concept_epoche_html = real_article_page(
     chapo="L’épochè est un mot grec qui désigne la suspension du jugement. Les sceptiques antiques en faisaient le chemin vers la tranquillité de l’esprit. Aujourd’hui, savoir ne pas conclure trop vite reste une compétence rare et précieuse.",
     ref="Concept",
     description="Épochè : définition simple de la suspension du jugement chez les sceptiques grecs, et comment suspendre son jugement au quotidien pour gagner en sérénité.",
-    cover_path=None,
-    cover_credit=None,
+    cover_path="assets/img/concept-epoche-cover.webp",
+    cover_credit="Pêcheurs sur un ponton, lac au soleil couchant",
     tags=[("concepts.html", "Concepts")],
     body_html=CONCEPT_EPOCHE_BODY,
     word_count=611,
@@ -2875,7 +2887,7 @@ _PILIER_CONCEPT_EPOCHE = {
     "category": "concepts", "date": "9999-12-31",
     "href": "concepts/epoche.html", "title": "Épochè",
     "chapo": "L’art de suspendre son jugement pour gagner en paix",
-    "img": "assets/img/og-default.jpg", "html": concept_epoche_html,
+    "img": "assets/img/concept-epoche-cover.webp", "html": concept_epoche_html,
 }
 PILIER_PAGES.append(_PILIER_CONCEPT_EPOCHE)
 _register_pilier_page(_PILIER_CONCEPT_EPOCHE)
@@ -2887,8 +2899,8 @@ concept_surhomme_html = real_article_page(
     chapo="Le surhomme est l’une des idées les plus célèbres et les plus mal comprises de Nietzsche. Il ne s’agit ni d’un héros de bande dessinée, ni d’une race supérieure, mais d’un idéal : celui qui crée ses propres valeurs et ne cesse de se dépasser.",
     ref="Concept",
     description="Le surhomme de Nietzsche expliqué simplement : ce qu’il est vraiment, les contresens à éviter, et ce que cette idée peut t’apprendre aujourd’hui.",
-    cover_path=None,
-    cover_credit=None,
+    cover_path="assets/img/concept-surhomme-cover.webp",
+    cover_credit="Volcan enneigé dominant une vaste vallée",
     tags=[("concepts.html", "Concepts")],
     body_html=CONCEPT_SURHOMME_BODY,
     word_count=623,
@@ -2905,7 +2917,7 @@ _PILIER_CONCEPT_SURHOMME = {
     "category": "concepts", "date": "9999-12-31",
     "href": "concepts/surhomme.html", "title": "Surhomme",
     "chapo": "Se dépasser soi-même, pas dominer les autres",
-    "img": "assets/img/og-default.jpg", "html": concept_surhomme_html,
+    "img": "assets/img/concept-surhomme-cover.webp", "html": concept_surhomme_html,
 }
 PILIER_PAGES.append(_PILIER_CONCEPT_SURHOMME)
 _register_pilier_page(_PILIER_CONCEPT_SURHOMME)
@@ -2917,8 +2929,8 @@ comparatif_ataraxie_vs_apathie_html = real_article_page(
     chapo="Ataraxie et apathie désignent toutes deux une forme de paix intérieure héritée des philosophes grecs. Mais elles ne visent pas la même chose, et aucune ne veut dire ne plus rien ressentir. Les distinguer aide à chercher le calme sans s’éteindre.",
     ref="Comparatif",
     description="Ataraxie et apathie : la différence entre l’idéal épicurien et l’idéal stoïcien, les contresens à éviter, et laquelle choisir pour trouver la paix intérieure.",
-    cover_path=None,
-    cover_credit=None,
+    cover_path="assets/img/comparatif-ataraxie-vs-apathie-cover.webp",
+    cover_credit="Voilier dans la tempête au pied des falaises",
     tags=[("comparatifs.html", "Comparatifs")],
     body_html=COMPARATIF_ATARAXIE_VS_APATHIE_BODY,
     word_count=666,
@@ -2935,7 +2947,7 @@ _PILIER_COMPARATIF_ATARAXIE_VS_APATHIE = {
     "category": "comparatifs", "date": "9999-12-31",
     "href": "comparatifs/ataraxie-vs-apathie.html", "title": "Ataraxie ou apathie",
     "chapo": "La paix intérieure n’est pas l’indifférence",
-    "img": "assets/img/og-default.jpg", "html": comparatif_ataraxie_vs_apathie_html,
+    "img": "assets/img/comparatif-ataraxie-vs-apathie-cover.webp", "html": comparatif_ataraxie_vs_apathie_html,
 }
 PILIER_PAGES.append(_PILIER_COMPARATIF_ATARAXIE_VS_APATHIE)
 _register_pilier_page(_PILIER_COMPARATIF_ATARAXIE_VS_APATHIE)
@@ -2947,8 +2959,8 @@ comparatif_sartre_vs_camus_html = real_article_page(
     chapo="Sartre et Camus ont été amis, puis rivaux. On les range souvent ensemble parmi les existentialistes, mais leurs réponses au même constat divergent. L’un mise sur la liberté et l’engagement, l’autre sur la lucidité, la révolte et la mesure.",
     ref="Comparatif",
     description="Sartre et Camus : leurs points communs, la vraie différence entre existentialisme et absurde, l’histoire de leur brouille, et laquelle des deux pensées te parle.",
-    cover_path=None,
-    cover_credit=None,
+    cover_path="assets/img/comparatif-sartre-vs-camus-cover.webp",
+    cover_credit="Route de vallée vers un village de montagne",
     tags=[("comparatifs.html", "Comparatifs")],
     body_html=COMPARATIF_SARTRE_VS_CAMUS_BODY,
     word_count=628,
@@ -2965,7 +2977,7 @@ _PILIER_COMPARATIF_SARTRE_VS_CAMUS = {
     "category": "comparatifs", "date": "9999-12-31",
     "href": "comparatifs/sartre-vs-camus.html", "title": "Sartre ou Camus",
     "chapo": "La liberté qui s’engage ou l’absurde qui se révolte",
-    "img": "assets/img/og-default.jpg", "html": comparatif_sartre_vs_camus_html,
+    "img": "assets/img/comparatif-sartre-vs-camus-cover.webp", "html": comparatif_sartre_vs_camus_html,
 }
 PILIER_PAGES.append(_PILIER_COMPARATIF_SARTRE_VS_CAMUS)
 _register_pilier_page(_PILIER_COMPARATIF_SARTRE_VS_CAMUS)
@@ -2977,8 +2989,8 @@ comparatif_stoicisme_vs_tcc_html = real_article_page(
     chapo="Les thérapies cognitives et comportementales reposent sur une idée que les stoïciens formulaient il y a deux mille ans : nos émotions dépendent de nos jugements. Les deux se ressemblent, mais ne répondent pas aux mêmes besoins.",
     ref="Comparatif",
     description="Stoïcisme et thérapie cognitivo-comportementale (TCC) : ce qu’ils partagent, ce qui les distingue, et quand se tourner vers l’un ou l’autre.",
-    cover_path=None,
-    cover_credit=None,
+    cover_path="assets/img/comparatif-stoicisme-vs-tcc-cover.webp",
+    cover_credit="Rivière et village sous un ciel pâle",
     tags=[("comparatifs.html", "Comparatifs")],
     body_html=COMPARATIF_STOICISME_VS_TCC_BODY,
     word_count=618,
@@ -2995,7 +3007,7 @@ _PILIER_COMPARATIF_STOICISME_VS_TCC = {
     "category": "comparatifs", "date": "9999-12-31",
     "href": "comparatifs/stoicisme-vs-tcc.html", "title": "Stoïcisme ou TCC",
     "chapo": "Une sagesse antique, une thérapie moderne",
-    "img": "assets/img/og-default.jpg", "html": comparatif_stoicisme_vs_tcc_html,
+    "img": "assets/img/comparatif-stoicisme-vs-tcc-cover.webp", "html": comparatif_stoicisme_vs_tcc_html,
 }
 PILIER_PAGES.append(_PILIER_COMPARATIF_STOICISME_VS_TCC)
 _register_pilier_page(_PILIER_COMPARATIF_STOICISME_VS_TCC)
@@ -3007,8 +3019,8 @@ mythologie_boite_de_pandore_html = real_article_page(
     chapo="Tout le monde connaît l’expression ouvrir la boîte de Pandore. Mais le mythe a une fin que presque tout le monde lit à l’envers : quand tous les maux s’échappent, une seule chose reste enfermée, l’espérance. Est-ce une chance ou un piège ?",
     ref="Mythologie",
     description="La boîte de Pandore expliquée simplement : le mythe d’Hésiode, ce que signifie l’expression, et pourquoi l’espoir resté au fond est plus ambigu qu’on le croit.",
-    cover_path=None,
-    cover_credit=None,
+    cover_path="assets/img/mythologie-boite-de-pandore-cover.webp",
+    cover_credit="Sources fumantes aux couleurs étranges",
     tags=[("mythologie.html", "Mythologie")],
     body_html=MYTHOLOGIE_BOITE_DE_PANDORE_BODY,
     word_count=657,
@@ -3025,7 +3037,7 @@ _PILIER_MYTHOLOGIE_BOITE_DE_PANDORE = {
     "category": "mythologie", "date": "9999-12-31",
     "href": "mythologie/boite-de-pandore.html", "title": "La boîte de Pandore",
     "chapo": "Pourquoi l’espérance est restée au fond de la jarre",
-    "img": "assets/img/og-default.jpg", "html": mythologie_boite_de_pandore_html,
+    "img": "assets/img/mythologie-boite-de-pandore-cover.webp", "html": mythologie_boite_de_pandore_html,
 }
 PILIER_PAGES.append(_PILIER_MYTHOLOGIE_BOITE_DE_PANDORE)
 _register_pilier_page(_PILIER_MYTHOLOGIE_BOITE_DE_PANDORE)
@@ -3037,8 +3049,8 @@ mythologie_epee_de_damocles_html = real_article_page(
     chapo="Avoir une épée de Damoclès au-dessus de la tête, c’est vivre sous une menace permanente. La légende racontée par Cicéron dit pourtant autre chose : elle parle de l’envie, et du prix caché des vies qui font rêver.",
     ref="Mythologie",
     description="L’épée de Damoclès expliquée simplement : la légende rapportée par Cicéron, le sens de l’expression, et ce qu’elle dit de la vie que l’on envie aux autres.",
-    cover_path=None,
-    cover_credit=None,
+    cover_path="assets/img/mythologie-epee-de-damocles-cover.webp",
+    cover_credit="Nuages roses au-dessus d’une prairie",
     tags=[("mythologie.html", "Mythologie")],
     body_html=MYTHOLOGIE_EPEE_DE_DAMOCLES_BODY,
     word_count=570,
@@ -3055,7 +3067,7 @@ _PILIER_MYTHOLOGIE_EPEE_DE_DAMOCLES = {
     "category": "mythologie", "date": "9999-12-31",
     "href": "mythologie/epee-de-damocles.html", "title": "L’épée de Damoclès",
     "chapo": "Ce que coûte la vie que tu envies",
-    "img": "assets/img/og-default.jpg", "html": mythologie_epee_de_damocles_html,
+    "img": "assets/img/mythologie-epee-de-damocles-cover.webp", "html": mythologie_epee_de_damocles_html,
 }
 PILIER_PAGES.append(_PILIER_MYTHOLOGIE_EPEE_DE_DAMOCLES)
 _register_pilier_page(_PILIER_MYTHOLOGIE_EPEE_DE_DAMOCLES)
@@ -3067,8 +3079,8 @@ mythologie_supplice_de_tantale_html = real_article_page(
     chapo="Le supplice de Tantale désigne une frustration cruelle : avoir à portée de main ce qu’on désire, sans pouvoir l’atteindre. Le mythe grec décrit un châtiment des Enfers. Il décrit aussi, sans qu’on le remarque, une manière très moderne de désirer.",
     ref="Mythologie",
     description="Le supplice de Tantale expliqué simplement : le mythe raconté par Homère, le sens de l’expression, et ce qu’il nous apprend sur le désir qui ne se rassasie jamais.",
-    cover_path=None,
-    cover_credit=None,
+    cover_path="assets/img/mythologie-supplice-de-tantale-cover.webp",
+    cover_credit="Île au phare et voilier au coucher du soleil",
     tags=[("mythologie.html", "Mythologie")],
     body_html=MYTHOLOGIE_SUPPLICE_DE_TANTALE_BODY,
     word_count=593,
@@ -3085,7 +3097,7 @@ _PILIER_MYTHOLOGIE_SUPPLICE_DE_TANTALE = {
     "category": "mythologie", "date": "9999-12-31",
     "href": "mythologie/supplice-de-tantale.html", "title": "Le supplice de Tantale",
     "chapo": "Toujours à portée de main, jamais atteint",
-    "img": "assets/img/og-default.jpg", "html": mythologie_supplice_de_tantale_html,
+    "img": "assets/img/mythologie-supplice-de-tantale-cover.webp", "html": mythologie_supplice_de_tantale_html,
 }
 PILIER_PAGES.append(_PILIER_MYTHOLOGIE_SUPPLICE_DE_TANTALE)
 _register_pilier_page(_PILIER_MYTHOLOGIE_SUPPLICE_DE_TANTALE)
