@@ -13,7 +13,11 @@ name: Publication quotidienne
 
 on:
   schedule:
-    - cron: "10 23 * * *"   # 00 h 10 à Paris en hiver, 01 h 10 en été
+    # GitHub retarde souvent ses tâches programmées de plusieurs heures :
+    # trois relances dans la nuit pour qu'au moins une passe tôt.
+    - cron: "5 23 * * *"    # 00 h 05 à Paris en hiver
+    - cron: "5 1 * * *"     # 02 h 05
+    - cron: "5 3 * * *"     # 04 h 05
   workflow_dispatch: {}
 
 jobs:
